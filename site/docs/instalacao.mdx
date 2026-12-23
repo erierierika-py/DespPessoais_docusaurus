@@ -1,0 +1,58 @@
+---
+sidebar_position: 2
+title: Instalação
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+Segue estes passos para instalar e executar o Gestor de Despesas Pessoais.
+
+## Requisitos
+
+- **Python** 3.10 ou superior
+- **Git**
+
+<Tabs groupId="sistema">
+  <TabItem value="windows" label="Windows" default>
+
+```powershell
+git clone https://github.com/erierierika-py/Gestao_de_despesas_pessoais.git
+cd Gestao_de_despesas_pessoais
+pip install -r requirements.txt
+python main.py
+```
+
+  </TabItem>
+  <TabItem value="mac" label="macOS">
+
+```bash
+git clone https://github.com/erierierika-py/Gestao_de_despesas_pessoais.git
+cd Gestao_de_despesas_pessoais
+pip3 install -r requirements.txt
+python3 main.py
+```
+
+  </TabItem>
+  <TabItem value="linux" label="Linux">
+
+```bash
+git clone https://github.com/erierierika-py/Gestao_de_despesas_pessoais.git
+cd Gestao_de_despesas_pessoais
+pip3 install -r requirements.txt
+python3 main.py
+```
+
+  </TabItem>
+</Tabs>
+
+:::note
+Se o comando `python` não funcionar no Windows, experimenta `py main.py`.
+:::
+
+## Verificar a instalação
+
+Ao executar `python main.py`, deve aparecer o título **Gestor de Despesas**
+e o número de despesas registadas.
