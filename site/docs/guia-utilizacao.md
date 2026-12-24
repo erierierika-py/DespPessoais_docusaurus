@@ -102,3 +102,112 @@ As datas devem respeitar o formato AAAA-MM-DD.
 Se introduzires dados inválidos, a aplicação apresenta
 uma mensagem de erro.
 :::
+
+## 4. Gestão de despesas
+
+A aplicação permite adicionar, consultar, editar e remover despesas.
+
+### 4.1 Adicionar uma despesa
+
+No menu principal, seleciona:
+
+**1 - Adicionar despesa**
+
+A aplicação solicita as seguintes informações:
+
+1. Descrição da despesa.
+2. Valor.
+3. Categoria.
+4. Data.
+
+**Exemplo de registo:**
+
+| Campo | Exemplo |
+|---|---|
+| Descrição | Supermercado |
+| Valor | 35,50 |
+| Categoria | Alimentação |
+| Data | 2026-11-18 |
+
+Depois de introduzires os dados corretamente,
+a despesa fica registada.
+
+### 4.2 Consultar despesas
+
+Seleciona:
+
+**2 - Consultar despesas**
+
+Esta opção permite visualizar as despesas
+anteriormente registadas.
+
+### 4.3 Editar uma despesa
+
+Seleciona:
+
+**3 - Editar despesa**
+
+Para alterar uma despesa:
+
+1. Consulta as despesas existentes.
+2. Identifica o ID da despesa.
+3. Seleciona a opção de edição.
+4. Introduz o ID correspondente.
+5. Altera os dados pretendidos.
+
+### 4.4 Remover uma despesa
+
+Seleciona:
+
+**4 - Remover despesa**
+
+A aplicação permite eliminar despesas através do respetivo ID.
+
+Antes da eliminação, é solicitada uma confirmação.
+
+:::warning Eliminação de dados
+Confirma sempre que selecionaste a despesa correta
+antes de proceder à eliminação.
+:::
+
+### 4.5 Pesquisar despesas
+
+Seleciona:
+
+**8 - Pesquisar despesas**
+
+Permite procurar despesas através da descrição.
+
+A pesquisa não distingue letras maiúsculas de minúsculas.
+
+**Exemplo:**
+
+Pesquisar por `supermercado` permite encontrar
+uma despesa com a descrição `Supermercado`.
+
+### 4.6 Filtrar por categoria
+
+Seleciona:
+
+**9 - Filtrar por categoria**
+
+Esta funcionalidade apresenta apenas as despesas
+pertencentes à categoria selecionada.
+
+Por exemplo, podes consultar apenas despesas
+da categoria Alimentação.
+
+### 4.7 Consultar gastos por categoria
+
+Seleciona:
+
+**10 - Gasto por categoria**
+
+A aplicação apresenta:
+
+- O valor total gasto em cada categoria.
+- A percentagem que cada categoria representa
+  no total das despesas.
+
+Esta funcionalidade ajuda a identificar
+as categorias com maiores gastos.
