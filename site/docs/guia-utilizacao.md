@@ -211,3 +211,167 @@ A aplicação apresenta:
 
 Esta funcionalidade ajuda a identificar
 as categorias com maiores gastos.
+
+## 5. Rendimentos e saldo
+
+### 5.1 Gestão de rendimentos
+
+Seleciona:
+
+**5 - Rendimentos**
+
+Esta funcionalidade permite:
+
+- Registar novos rendimentos.
+- Consultar rendimentos existentes.
+- Alterar rendimentos.
+- Eliminar rendimentos.
+
+Os rendimentos representam o dinheiro recebido,
+como salários ou outras fontes de rendimento.
+
+### 5.2 Consultar saldo e histórico
+
+Seleciona:
+
+**6 - Saldo e histórico**
+
+O saldo corresponde à diferença entre
+os rendimentos e as despesas.
+
+**Fórmula:**
+
+```text
+Saldo = Total de rendimentos - Total de despesas
+```
+
+O histórico permite consultar um resumo
+financeiro organizado por meses.
+
+:::info
+A consulta do saldo permite acompanhar
+a situação financeira ao longo do tempo.
+:::
+
+## 6. Orçamento e poupança
+
+### 6.1 Limite mensal
+
+A aplicação permite definir um limite
+máximo de gastos por mês.
+
+Quando os gastos se aproximam desse limite,
+a aplicação apresenta avisos.
+
+### 6.2 Objetivos de poupança
+
+Seleciona:
+
+**7 - Poupança**
+
+Esta funcionalidade permite:
+
+- Definir um objetivo de poupança.
+- Acompanhar o progresso.
+- Consultar o valor que falta poupar.
+
+**Exemplo:**
+
+| Informação | Valor |
+|---|---|
+| Objetivo | 1000 € |
+| Valor poupado | 400 € |
+| Progresso | 40% |
+| Valor em falta | 600 € |
+
+:::tip
+Definir objetivos de poupança ajuda a organizar
+as finanças e a acompanhar o progresso financeiro.
+:::
+
+## 7. Gestão de subscrições
+
+Seleciona:
+
+**11 - Subscrições**
+
+Esta funcionalidade permite gerir
+pagamentos regulares.
+
+Exemplos:
+
+- Netflix
+- Spotify
+- Ginásio
+- Outros serviços
+
+O utilizador pode acompanhar os custos
+associados às suas subscrições.
+
+## 8. Gestão de dados
+
+### 8.1 Exportação de dados
+
+A aplicação disponibiliza uma funcionalidade
+de exportação que permite gerar um resumo
+financeiro em formato CSV.
+
+Os ficheiros CSV podem ser abertos
+em programas como o Microsoft Excel.
+
+### 8.2 Cópias de segurança
+
+Seleciona:
+
+**12 - Backup**
+
+Esta funcionalidade permite:
+
+1. Criar uma cópia de segurança dos dados.
+2. Consultar cópias existentes.
+3. Restaurar uma cópia anterior.
+
+As cópias são guardadas na pasta `backups/`.
+
+:::danger Atenção
+Restaurar uma cópia de segurança pode substituir
+os dados atuais.
+
+Antes de restaurar, confirma que escolheste
+a cópia correta.
+:::
+
+## 9. Ajuda
+
+Seleciona:
+
+**13 - Ajuda**
+
+A aplicação apresenta instruções sobre:
+
+- Gestão de despesas.
+- Rendimentos e saldo.
+- Orçamento e poupança.
+- Subscrições.
+- Exportação e backup.
+- Formatos de dados aceites.
+
+Esta funcionalidade permite consultar
+as instruções sem sair da aplicação.
+
+## 10. Sair da aplicação
+
+Seleciona:
+
+**0 - Sair**
+
+A aplicação termina a sessão.
+
+Os dados registados permanecem guardados
+e estarão disponíveis quando voltares
+a iniciar sessão.
+
+:::note
+Não precisas de registar novamente as despesas
+ou os rendimentos sempre que abres a aplicação.
+:::
