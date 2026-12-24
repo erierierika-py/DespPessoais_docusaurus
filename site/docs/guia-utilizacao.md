@@ -30,12 +30,14 @@ python main.py
 4. Depois da autenticação, aparece o menu principal.
 5. Escolhe uma opção introduzindo o número correspondente.
 
-:::note Segurança
+:::note[Segurança]
+
 A aplicação utiliza uma palavra-passe para proteger o acesso
 aos dados financeiros.
 
 Quando terminares a sessão, os dados continuam guardados
 e estarão disponíveis na próxima utilização.
+
 :::
 
 ## 2. Menu principal
@@ -76,9 +78,10 @@ Por exemplo:
 - **13** - Consultar a ajuda.
 - **0** - Sair da aplicação.
 
-:::tip Cancelar operações
-Para cancelar uma operação, basta carregar em
-**Enter** sem escrever nada.
+:::tip[Cancelar operações]
+
+Para cancelar uma operação, basta carregar em **Enter** sem escrever nada.
+
 :::
 
 ## 3. Formatos aceites
@@ -94,13 +97,15 @@ informações financeiras.
 | Descrição | Texto | Supermercado |
 | Categoria | Categoria disponível | Alimentação |
 
-:::warning Atenção
+:::warning[Atenção]
+
 Os valores devem ser superiores a zero.
 
 As datas devem respeitar o formato AAAA-MM-DD.
 
 Se introduzires dados inválidos, a aplicação apresenta
 uma mensagem de erro.
+
 :::
 
 ## 4. Gestão de despesas
@@ -165,9 +170,11 @@ A aplicação permite eliminar despesas através do respetivo ID.
 
 Antes da eliminação, é solicitada uma confirmação.
 
-:::warning Eliminação de dados
+:::warning[Eliminação de dados]
+
 Confirma sempre que selecionaste a despesa correta
 antes de proceder à eliminação.
+
 :::
 
 ### 4.5 Pesquisar despesas
@@ -285,8 +292,10 @@ Esta funcionalidade permite:
 | Valor em falta | 600 € |
 
 :::tip
+
 Definir objetivos de poupança ajuda a organizar
 as finanças e a acompanhar o progresso financeiro.
+
 :::
 
 ## 7. Gestão de subscrições
@@ -333,12 +342,14 @@ Esta funcionalidade permite:
 
 As cópias são guardadas na pasta `backups/`.
 
-:::danger Atenção
+:::danger[Atenção]
+
 Restaurar uma cópia de segurança pode substituir
 os dados atuais.
 
 Antes de restaurar, confirma que escolheste
 a cópia correta.
+
 :::
 
 ## 9. Ajuda
