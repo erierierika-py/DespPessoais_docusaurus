@@ -20,7 +20,13 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
+            Começar a usar
+          </Link>
+          <Link
+            className="button button--outline button--secondary button--lg"
+            style={{marginLeft: '1rem'}}
+            to="https://github.com/erierierika-py/Gestao_de_despesas_pessoais">
+            Ver no GitHub
           </Link>
         </div>
       </div>
@@ -32,8 +38,8 @@ export default function Home() {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      title="Gestor de Despesas Pessoais"
+      description="Aplicação de consola em Python para gerir despesas, rendimentos e poupança.">
       <HomepageHeader />
       <main>
         <HomepageFeatures />
