@@ -43,6 +43,15 @@ export default function Home() {
       <HomepageHeader />
       <main>
         <HomepageFeatures />
+        <section className="container padding-vert--lg text--center">
+          <Heading as="h2">Tudo na consola</Heading>
+          <p>Sem janelas nem browser: só escreves o número da opção.</p>
+          <img
+            src="img/menu-consola.png"
+            alt="Menu principal da aplicação na consola"
+            style={{maxWidth: '100%', borderRadius: '8px'}}
+          />
+        </section>
       </main>
     </Layout>
   );
