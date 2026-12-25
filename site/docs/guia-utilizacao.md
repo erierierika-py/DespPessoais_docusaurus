@@ -211,6 +211,12 @@ pertencentes à categoria selecionada.
 Por exemplo, podes consultar apenas despesas
 da categoria Alimentação.
 
+:::note
+
+Esta opção só mostra categorias que já estejam registadas na aplicação.
+
+:::
+
 ### 4.7 Consultar gastos por categoria
 
 Seleciona:
@@ -296,11 +302,12 @@ Seleciona:
 
 **7 - Poupança**
 
-Esta funcionalidade permite:
+O menu de poupança tem duas opções:
 
-- Definir um objetivo de poupança.
-- Acompanhar o progresso.
-- Consultar o valor que falta poupar.
+| Opção | O que faz |
+|---|---|
+| 1 - Ver progresso | Mostra o progresso em relação ao objetivo definido |
+| 2 - Definir/alterar objetivo | Define um novo objetivo de poupança ou altera o atual |
 
 **Exemplo:**
 
@@ -326,6 +333,14 @@ Seleciona:
 
 Esta funcionalidade permite gerir
 pagamentos regulares.
+
+O menu de subscrições tem três opções:
+
+| Opção | O que faz |
+|---|---|
+| 1 - Adicionar | Regista uma subscrição (por exemplo, Netflix) |
+| 2 - Listar | Mostra as subscrições registadas |
+| 3 - Remover | Elimina uma subscrição |
 
 Exemplos:
 
