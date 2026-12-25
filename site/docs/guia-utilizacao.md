@@ -325,16 +325,7 @@ associados às suas subscrições.
 
 ## 8. Gestão de dados
 
-### 8.1 Exportação de dados
-
-A aplicação disponibiliza uma funcionalidade
-de exportação que permite gerar um resumo
-financeiro em formato CSV.
-
-Os ficheiros CSV podem ser abertos
-em programas como o Microsoft Excel.
-
-### 8.2 Cópias de segurança
+### 8.1 Cópias de segurança
 
 Seleciona:
 
