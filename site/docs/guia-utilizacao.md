@@ -47,7 +47,7 @@ Depois de iniciares sessão, aparece o seguinte menu:
 ```text
 GESTÃO DE DESPESAS PESSOAIS
 
-0 despesas registadas.
+6 despesas registadas.
 
 1 - Adicionar despesa
 2 - Consultar despesas
@@ -64,6 +64,7 @@ GESTÃO DE DESPESAS PESSOAIS
 13 - Ajuda
 0 - Sair
 ```
+![Menu principal da aplicação](./img/menu-principal.png)
 
 Cada número corresponde a uma funcionalidade.
 
@@ -134,6 +135,8 @@ A aplicação solicita as seguintes informações:
 | Categoria | Alimentação |
 | Data | 2026-12-03 |
 
+![Registo de uma despesa na consola](./img/adicionar-despesa.png)
+
 Depois de introduzires os dados corretamente,
 a despesa fica registada.
 
@@ -145,6 +148,8 @@ Seleciona:
 
 Esta opção permite visualizar as despesas
 anteriormente registadas.
+
+![Lista de despesas registadas](./img/consultar-despesas.png)
 
 ### 4.3 Editar uma despesa
 
@@ -218,6 +223,8 @@ A aplicação apresenta:
 - A percentagem que cada categoria representa
   no total das despesas.
 
+![Gasto por categoria, com totais e percentagens](./img/gasto-por-categoria.png)
+
 Esta funcionalidade ajuda a identificar
 as categorias com maiores gastos.
 
@@ -236,6 +243,8 @@ Esta funcionalidade permite:
 - Alterar rendimentos.
 - Eliminar rendimentos.
 - Voltar
+
+![Lista de rendimentos registados](./img/rendimentos.png)
 
 Os rendimentos representam o dinheiro recebido,
 como salários ou outras fontes de rendimento.
@@ -264,6 +273,8 @@ Este menu tem cinco opções:
 | 3 - Histórico mês a mês | Evolução financeira ao longo dos meses |
 | 4 - Definir limite de gastos mensal | Define o máximo que queres gastar por mês |
 | 5 - Consultar limite restante | Mostra quanto ainda podes gastar |
+
+![Saldo mensal e histórico](./img/saldo-historico.png)
 
 :::warning[Saldo negativo]
 
@@ -339,6 +350,8 @@ Esta funcionalidade permite:
 1. Criar uma cópia de segurança dos dados.
 2. Consultar cópias existentes.
 3. Restaurar uma cópia anterior.
+
+![Menu de backup da aplicação](./img/backup.png)
 
 As cópias são guardadas na pasta `backups/`.
 
