@@ -132,7 +132,7 @@ A aplicação solicita as seguintes informações:
 | Descrição | Supermercado |
 | Valor | 35,50 |
 | Categoria | Alimentação |
-| Data | 2026-11-18 |
+| Data | 2026-12-03 |
 
 Depois de introduzires os dados corretamente,
 a despesa fica registada.
@@ -176,6 +176,8 @@ Confirma sempre que selecionaste a despesa correta
 antes de proceder à eliminação.
 
 :::
+
+Para confirmar, responde **s**. Para cancelar, responde **n**.
 
 ### 4.5 Pesquisar despesas
 
@@ -229,10 +231,11 @@ Seleciona:
 
 Esta funcionalidade permite:
 
-- Registar novos rendimentos.
-- Consultar rendimentos existentes.
+- Registar rendimentos.
+- Listar rendimentos
 - Alterar rendimentos.
 - Eliminar rendimentos.
+- Voltar
 
 Os rendimentos representam o dinheiro recebido,
 como salários ou outras fontes de rendimento.
