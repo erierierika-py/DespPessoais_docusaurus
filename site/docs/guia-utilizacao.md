@@ -252,25 +252,31 @@ os rendimentos e as despesas.
 Saldo = Total de rendimentos - Total de despesas
 ```
 
-O histórico permite consultar um resumo
-financeiro organizado por meses.
+Este menu tem cinco opções:
+
+| Opção | O que faz |
+|---|---|
+| 1 - Saldo total | Diferença entre todos os rendimentos e todas as despesas |
+| 2 - Resumo de um mês | Rendimentos, despesas e saldo de um mês à escolha |
+| 3 - Histórico mês a mês | Evolução financeira ao longo dos meses |
+| 4 - Definir limite de gastos mensal | Define o máximo que queres gastar por mês |
+| 5 - Consultar limite restante | Mostra quanto ainda podes gastar |
+
+:::warning[Saldo negativo]
+
+Se o saldo ficar negativo, o menu principal mostra uma linha de **AVISO**
+com o valor em falta.
+
+:::
 
 :::info
 A consulta do saldo permite acompanhar
 a situação financeira ao longo do tempo.
 :::
 
-## 6. Orçamento e poupança
+## 6. Poupança
 
-### 6.1 Limite mensal
-
-A aplicação permite definir um limite
-máximo de gastos por mês.
-
-Quando os gastos se aproximam desse limite,
-a aplicação apresenta avisos.
-
-### 6.2 Objetivos de poupança
+### 6.1 Objetivos de poupança
 
 Seleciona:
 
