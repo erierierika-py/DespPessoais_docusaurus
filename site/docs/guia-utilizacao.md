@@ -199,6 +199,8 @@ A pesquisa não distingue letras maiúsculas de minúsculas.
 Pesquisar por `supermercado` permite encontrar
 uma despesa com a descrição `Supermercado`.
 
+![Pesquisa de despesas pela descrição](./img/pesquisar-despesas.png)
+
 ### 4.6 Filtrar por categoria
 
 Seleciona:
@@ -318,6 +320,8 @@ O menu de poupança tem duas opções:
 | Progresso | 40% |
 | Valor em falta | 600 € |
 
+![Menu de poupança da aplicação](./img/poupanca.png)
+
 :::tip
 
 Definir objetivos de poupança ajuda a organizar
@@ -341,6 +345,8 @@ O menu de subscrições tem três opções:
 | 1 - Adicionar | Regista uma subscrição (por exemplo, Netflix) |
 | 2 - Listar | Mostra as subscrições registadas |
 | 3 - Remover | Elimina uma subscrição |
+
+![Menu de subscrições da aplicação](./img/subscricoes.png)
 
 Exemplos:
 
@@ -394,6 +400,8 @@ A aplicação apresenta instruções sobre:
 - Subscrições.
 - Exportação e backup.
 - Formatos de dados aceites.
+
+![Ecrã de ajuda da aplicação](./img/ajuda.png)
 
 Esta funcionalidade permite consultar
 as instruções sem sair da aplicação.
