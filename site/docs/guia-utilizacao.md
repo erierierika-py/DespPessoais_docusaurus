@@ -47,7 +47,7 @@ Depois de iniciares sessão, aparece o seguinte menu:
 ```text
 GESTÃO DE DESPESAS PESSOAIS
 
-0 despesas registadas.
+6 despesas registadas.
 
 1 - Adicionar despesa
 2 - Consultar despesas
@@ -64,6 +64,7 @@ GESTÃO DE DESPESAS PESSOAIS
 13 - Ajuda
 0 - Sair
 ```
+![Menu principal da aplicação](./img/menu-principal.png)
 
 Cada número corresponde a uma funcionalidade.
 
@@ -132,7 +133,9 @@ A aplicação solicita as seguintes informações:
 | Descrição | Supermercado |
 | Valor | 35,50 |
 | Categoria | Alimentação |
-| Data | 2026-11-18 |
+| Data | 2026-12-03 |
+
+![Registo de uma despesa na consola](./img/adicionar-despesa.png)
 
 Depois de introduzires os dados corretamente,
 a despesa fica registada.
@@ -145,6 +148,8 @@ Seleciona:
 
 Esta opção permite visualizar as despesas
 anteriormente registadas.
+
+![Lista de despesas registadas](./img/consultar-despesas.png)
 
 ### 4.3 Editar uma despesa
 
@@ -177,6 +182,8 @@ antes de proceder à eliminação.
 
 :::
 
+Para confirmar, responde **s**. Para cancelar, responde **n**.
+
 ### 4.5 Pesquisar despesas
 
 Seleciona:
@@ -192,6 +199,8 @@ A pesquisa não distingue letras maiúsculas de minúsculas.
 Pesquisar por `supermercado` permite encontrar
 uma despesa com a descrição `Supermercado`.
 
+![Pesquisa de despesas pela descrição](./img/pesquisar-despesas.png)
+
 ### 4.6 Filtrar por categoria
 
 Seleciona:
@@ -204,6 +213,12 @@ pertencentes à categoria selecionada.
 Por exemplo, podes consultar apenas despesas
 da categoria Alimentação.
 
+:::note
+
+Esta opção só mostra categorias que já estejam registadas na aplicação.
+
+:::
+
 ### 4.7 Consultar gastos por categoria
 
 Seleciona:
@@ -215,6 +230,8 @@ A aplicação apresenta:
 - O valor total gasto em cada categoria.
 - A percentagem que cada categoria representa
   no total das despesas.
+
+![Gasto por categoria, com totais e percentagens](./img/gasto-por-categoria.png)
 
 Esta funcionalidade ajuda a identificar
 as categorias com maiores gastos.
@@ -229,10 +246,13 @@ Seleciona:
 
 Esta funcionalidade permite:
 
-- Registar novos rendimentos.
-- Consultar rendimentos existentes.
+- Registar rendimentos.
+- Listar rendimentos
 - Alterar rendimentos.
 - Eliminar rendimentos.
+- Voltar
+
+![Lista de rendimentos registados](./img/rendimentos.png)
 
 Os rendimentos representam o dinheiro recebido,
 como salários ou outras fontes de rendimento.
@@ -252,35 +272,44 @@ os rendimentos e as despesas.
 Saldo = Total de rendimentos - Total de despesas
 ```
 
-O histórico permite consultar um resumo
-financeiro organizado por meses.
+Este menu tem cinco opções:
+
+| Opção | O que faz |
+|---|---|
+| 1 - Saldo total | Diferença entre todos os rendimentos e todas as despesas |
+| 2 - Resumo de um mês | Rendimentos, despesas e saldo de um mês à escolha |
+| 3 - Histórico mês a mês | Evolução financeira ao longo dos meses |
+| 4 - Definir limite de gastos mensal | Define o máximo que queres gastar por mês |
+| 5 - Consultar limite restante | Mostra quanto ainda podes gastar |
+
+![Saldo mensal e histórico](./img/saldo-historico.png)
+
+:::warning[Saldo negativo]
+
+Se o saldo ficar negativo, o menu principal mostra uma linha de **AVISO**
+com o valor em falta.
+
+:::
 
 :::info
 A consulta do saldo permite acompanhar
 a situação financeira ao longo do tempo.
 :::
 
-## 6. Orçamento e poupança
+## 6. Poupança
 
-### 6.1 Limite mensal
-
-A aplicação permite definir um limite
-máximo de gastos por mês.
-
-Quando os gastos se aproximam desse limite,
-a aplicação apresenta avisos.
-
-### 6.2 Objetivos de poupança
+### 6.1 Objetivos de poupança
 
 Seleciona:
 
 **7 - Poupança**
 
-Esta funcionalidade permite:
+O menu de poupança tem duas opções:
 
-- Definir um objetivo de poupança.
-- Acompanhar o progresso.
-- Consultar o valor que falta poupar.
+| Opção | O que faz |
+|---|---|
+| 1 - Ver progresso | Mostra o progresso em relação ao objetivo definido |
+| 2 - Definir/alterar objetivo | Define um novo objetivo de poupança ou altera o atual |
 
 **Exemplo:**
 
@@ -290,6 +319,8 @@ Esta funcionalidade permite:
 | Valor poupado | 400 € |
 | Progresso | 40% |
 | Valor em falta | 600 € |
+
+![Menu de poupança da aplicação](./img/poupanca.png)
 
 :::tip
 
@@ -307,6 +338,16 @@ Seleciona:
 Esta funcionalidade permite gerir
 pagamentos regulares.
 
+O menu de subscrições tem três opções:
+
+| Opção | O que faz |
+|---|---|
+| 1 - Adicionar | Regista uma subscrição (por exemplo, Netflix) |
+| 2 - Listar | Mostra as subscrições registadas |
+| 3 - Remover | Elimina uma subscrição |
+
+![Menu de subscrições da aplicação](./img/subscricoes.png)
+
 Exemplos:
 
 - Netflix
@@ -319,16 +360,7 @@ associados às suas subscrições.
 
 ## 8. Gestão de dados
 
-### 8.1 Exportação de dados
-
-A aplicação disponibiliza uma funcionalidade
-de exportação que permite gerar um resumo
-financeiro em formato CSV.
-
-Os ficheiros CSV podem ser abertos
-em programas como o Microsoft Excel.
-
-### 8.2 Cópias de segurança
+### 8.1 Cópias de segurança
 
 Seleciona:
 
@@ -339,6 +371,8 @@ Esta funcionalidade permite:
 1. Criar uma cópia de segurança dos dados.
 2. Consultar cópias existentes.
 3. Restaurar uma cópia anterior.
+
+![Menu de backup da aplicação](./img/backup.png)
 
 As cópias são guardadas na pasta `backups/`.
 
@@ -366,6 +400,8 @@ A aplicação apresenta instruções sobre:
 - Subscrições.
 - Exportação e backup.
 - Formatos de dados aceites.
+
+![Ecrã de ajuda da aplicação](./img/ajuda.png)
 
 Esta funcionalidade permite consultar
 as instruções sem sair da aplicação.
