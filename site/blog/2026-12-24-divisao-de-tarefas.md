@@ -1,5 +1,7 @@
 ---
 title: Divisão de tarefas
+authors: [dalila, erika, rodrigo]
+tags: [equipa]
 ---
 
 Para facilitar o desenvolvimento do projeto, dividimos

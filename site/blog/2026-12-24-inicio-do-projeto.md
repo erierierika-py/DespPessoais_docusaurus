@@ -1,5 +1,7 @@
 ---
 title: Início do projeto
+authors: [dalila, erika, rodrigo]
+tags: [projeto]
 ---
 
 Iniciámos o desenvolvimento de um website de documentação
