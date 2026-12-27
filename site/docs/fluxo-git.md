@@ -1,8 +1,4 @@
 
----
-title: Fluxo de trabalho Git
----
-
 # Fluxo de trabalho Git
 
 A equipa utiliza o Git e o GitHub para organizar o desenvolvimento do projeto e facilitar a colaboração entre os seus elementos.

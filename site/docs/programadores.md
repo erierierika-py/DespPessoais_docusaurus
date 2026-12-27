@@ -1,8 +1,3 @@
-
----
-title: Guia para programadores
----
-
 # Guia para programadores
 
 Este guia apresenta os passos necessários para configurar e desenvolver o website do projeto Despesas Pessoais.
