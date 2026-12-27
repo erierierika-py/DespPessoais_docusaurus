@@ -1,5 +1,7 @@
 ---
 title: Desenvolvimento colaborativo
+authors: [dalila, erika, rodrigo]
+tags: [desenvolvimento]
 ---
 
 Durante o desenvolvimento do projeto, utilizámos o Git
